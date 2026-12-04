@@ -8,7 +8,7 @@ Homebrew de IPTV para Nintendo Switch criado por **FNS Oficial**. O app tem as s
 
 1. Baixe `FNSTV.nro` da release atual e copie para `switch/FNSTV/FNSTV.nro` no microSD. Se estiver usando uma versão anterior à 1.2.0, substitua o arquivo uma vez para ativar a atualização automática.
 2. Abra **FNS TV** pelo hbmenu. Para dar mais memória ao player, abra um jogo mantendo **R** pressionado até aparecer o hbmenu em modo aplicativo, se o seu pack usa o atalho padrão.
-3. Digite o usuário e a senha da assinatura IPTV e selecione **Entrar**. O app consulta os 12 servidores em paralelo e conecta no primeiro que confirma uma conta ativa na API Xtream. Os endereços ficam fora da interface.
+3. Digite o usuário e a senha da assinatura IPTV e selecione **Entrar**. O app consulta os servidores cadastrados em grupos de até quatro conexões simultâneas e conecta no primeiro que confirma uma conta ativa na API Xtream. Os endereços ficam fora da interface.
 
 Cada servidor é consultado primeiro por HTTPS com validação de certificado. Quando a API daquele servidor não responde por HTTPS, o app tenta HTTP. O HTTP transmite usuário e senha sem criptografia. A senha fica na sessão e é descartada ao sair do app ou da conta.
 
@@ -21,6 +21,8 @@ Pressione **+** após o aviso para aplicar a atualização. Se o hbmenu retornar
 ## Catálogo e reprodução
 
 Em **Canais**, **Filmes** e **Séries**, as categorias ficam à esquerda, os títulos ao centro e a prévia à direita. Capas, sinopses e programação são carregadas conforme o provedor disponibiliza os dados. O **Master Search** busca nas três seções.
+
+O login abre o Início sem baixar o catálogo. Cada seção é carregada ao abrir a respectiva aba. Se o catálogo ultrapassar o limite de memória do app, um aviso indica que os resultados foram carregados parcialmente.
 
 Com o foco em um canal, filme ou episódio, pressione **A** para iniciar na mini tela. Pressione **A** de novo sobre o mesmo item para ampliar para tela cheia. No modo portátil, os dois toques na linha fazem a mesma coisa. Para uma série, abra primeiro a lista de temporadas e episódios.
 
