@@ -1,5 +1,7 @@
 # FNS TV
 
+<img src="Logo%20FNS%20TV.png" width="176" alt="Logo FNS TV">
+
 Homebrew de IPTV para Nintendo Switch criado por **FNS Oficial**. O app tem as seções **Início**, **Master Search**, **Canais**, **Filmes** e **Séries**. A reprodução usa FFmpeg e SDL2.
 
 [Baixar FNSTV.nro](https://github.com/feliphexp/FNS-TV/releases/latest/download/FNSTV.nro) · [Ver releases](https://github.com/feliphexp/FNS-TV/releases) · [Baixar código-fonte](https://github.com/feliphexp/FNS-TV/releases/latest/download/FNS-TV-fonte.zip)
@@ -39,7 +41,11 @@ Com o foco em um canal, filme ou episódio, pressione **A** para iniciar na mini
 | ZR / ZL | Atualizar o catálogo ou sair da conta |
 | + | Fechar o aplicativo ou aplicar uma atualização instalada |
 | A durante um filme ou episódio | Pausar ou continuar |
-| ← / → durante um filme ou episódio | Voltar ou avançar 10 segundos, se a fonte aceitar navegação |
+| ← / → durante um filme ou episódio | Abrir a prévia e mover 10 segundos na linha do tempo, quando o vídeo permite navegação |
+| A durante a prévia | Confirmar o tempo selecionado |
+| B durante a prévia | Cancelar e voltar ao ponto anterior |
+
+A prévia mostra uma cena do próprio vídeo e usa a conexão de reprodução existente. Você pode confirmar pelo tempo exibido enquanto a miniatura carrega. As setas também funcionam no direcional esquerdo. Canais ao vivo seguem com os controles de transmissão ao vivo.
 
 **Continue assistindo** guarda o ponto de filmes e episódios no microSD a cada dez segundos durante a reprodução em tela cheia, ao voltar do player e ao sair pelo botão **+**. O histórico acompanha o usuário quando a busca automática conecta por outro servidor. A retomada depende de o vídeo aceitar navegação.
 
